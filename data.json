@@ -1,201 +1,230 @@
 {
-  "updated_at": "04/12/2026 08:55",
-  "gap_estimate": "Abertura negativa, viés de queda",
-  "gap_tone": "negative",
-  "summary": "Pesam o Nasdaq fut. (-1,78%), S&P fut. (-0,58%), Ásia no vermelho (Nikkei -2,70%), dólar em alta (R$ 5,647, +1,05%) e Bitcoin em forte queda (-3,50%); Brent cai 2,25%. Europa sobe levemente. Ibovespa fechou quinta em 170.703 pts (-1,11%). Pendente/N/D: ajuste e WIN, ADRs/EWZ pré-market, CRB, CDS, minério Dalian, BTC em R$, agenda e notícias.",
-  "sections": [
+ "updated_at": "07/12/2026 08:55",
+ "gap_estimate": "Abertura mista, viés neutro",
+ "gap_tone": "neutral",
+ "summary": "Futuros de NY mistos (S&P -0,07%, Dow +0,15%, Nasdaq -0,39%), Europa levemente positiva e Brent estável (US$ 91,81, +0,20%); minério cai 1,07% em Dalian (pesa em Vale) e PBR sobe ~1,0% no pré-mercado. Ibovespa fechou sexta em 170.284 pts (-0,25%); ajuste do WIN em 170.810 (-696 pts). Pendente/N/D: Taxas - Frequências (outro agente), WIN ~09h (só fechamento anterior).",
+ "sections": [
+  {
+   "title": "Taxas - Frequências",
+   "items": [
     {
-      "title": "Taxas - Frequências",
-      "items": [
-        {
-          "label": "Nível 1",
-          "value": "173.325",
-          "tone": "neutral"
-        },
-        {
-          "label": "Nível 2",
-          "value": "173.230",
-          "tone": "neutral"
-        },
-        {
-          "label": "Nível 3",
-          "value": "172.800",
-          "tone": "neutral"
-        }
-      ]
+     "label": "Nível 1",
+     "value": "171.040",
+     "tone": "neutral"
     },
     {
-      "title": "Ajuste Mini Índice",
-      "items": [
-        {
-          "label": "Ajuste (pontos)",
-          "value": "N/D",
-          "tone": "neutral"
-        },
-        {
-          "label": "Variação (pontos)",
-          "value": "N/D",
-          "tone": "neutral"
-        },
-        {
-          "label": "WIN ~09h (WING27)",
-          "value": "N/D",
-          "tone": "neutral"
-        }
-      ]
+     "label": "Nível 2",
+     "value": "170.945",
+     "tone": "neutral"
     },
     {
-      "title": "Moedas",
-      "items": [
-        {
-          "label": "Dólar (USD/BRL)",
-          "value": "R$ 5,647 (+1,05%)",
-          "tone": "negative"
-        },
-        {
-          "label": "Bitcoin (USD)",
-          "value": "US$ 50.916 (-3,50%)",
-          "tone": "negative"
-        },
-        {
-          "label": "Bitcoin (R$, aprox.)",
-          "value": "N/D",
-          "tone": "neutral"
-        }
-      ]
-    },
-    {
-      "title": "Índices",
-      "items": [
-        {
-          "label": "DXY",
-          "value": "105,18 (+0,13%)",
-          "tone": "neutral"
-        },
-        {
-          "label": "VIX",
-          "value": "20,10 (+8,88%)",
-          "tone": "negative"
-        },
-        {
-          "label": "CRB (commodities)",
-          "value": "N/D",
-          "tone": "neutral"
-        },
-        {
-          "label": "EWZ (pré-market)",
-          "value": "N/D",
-          "tone": "neutral"
-        }
-      ]
-    },
-    {
-      "title": "ADR",
-      "items": [
-        {
-          "label": "Vale (VALE)",
-          "value": "N/D",
-          "tone": "neutral"
-        },
-        {
-          "label": "Petrobras (PBR)",
-          "value": "N/D",
-          "tone": "neutral"
-        }
-      ]
-    },
-    {
-      "title": "Futuros Americanos",
-      "items": [
-        {
-          "label": "S&P 500 fut. (ES)",
-          "value": "-0,58%",
-          "tone": "negative"
-        },
-        {
-          "label": "Dow Jones fut. (YM)",
-          "value": "+0,13%",
-          "tone": "neutral"
-        },
-        {
-          "label": "Nasdaq fut. (NQ)",
-          "value": "-1,78%",
-          "tone": "negative"
-        }
-      ]
-    },
-    {
-      "title": "Ásia",
-      "items": [
-        {
-          "label": "Nikkei 225",
-          "value": "59.944,73 (-2,70%)",
-          "tone": "negative"
-        },
-        {
-          "label": "Hang Seng",
-          "value": "22.272,52 (-1,17%)",
-          "tone": "negative"
-        },
-        {
-          "label": "CSI 300",
-          "value": "N/D",
-          "tone": "neutral"
-        }
-      ]
-    },
-    {
-      "title": "Europa",
-      "items": [
-        {
-          "label": "DAX",
-          "value": "25.933,04 (+0,47%)",
-          "tone": "positive"
-        },
-        {
-          "label": "FTSE 100",
-          "value": "10.991,07 (+0,59%)",
-          "tone": "positive"
-        },
-        {
-          "label": "Euro Stoxx 50",
-          "value": "6.227,72 (+0,11%)",
-          "tone": "neutral"
-        }
-      ]
-    },
-    {
-      "title": "Commodities",
-      "items": [
-        {
-          "label": "Petróleo Brent",
-          "value": "US$ 90,85 (-2,25%)",
-          "tone": "negative"
-        },
-        {
-          "label": "Minério de ferro (Dalian)",
-          "value": "N/D",
-          "tone": "neutral"
-        }
-      ]
-    },
-    {
-      "title": "Risco Brasil",
-      "items": [
-        {
-          "label": "CDS Brasil 5 anos",
-          "value": "N/D",
-          "tone": "neutral"
-        }
-      ]
+     "label": "Nível 3",
+     "value": "170.515",
+     "tone": "neutral"
     }
-  ],
-  "agenda": [],
-  "news": [
-    "Ibovespa fechou quinta (03/12) em 170.703 pts (-1,11%).",
-    "Brent recua 2,25% para US$ 90,85.",
-    "Bitcoin cai 3,50% para US$ 50.916.",
-    "Nikkei cai 2,70% e Hang Seng 1,17% no fechamento.",
-    "Agenda e notícias overnight não foram apuradas (N/D)."
-  ]
+   ]
+  },
+  {
+   "title": "Ajuste Mini Índice",
+   "items": [
+    {
+     "label": "Ajuste (pontos)",
+     "value": "170.810",
+     "tone": "neutral"
+    },
+    {
+     "label": "Variação (pontos)",
+     "value": "-696",
+     "tone": "negative"
+    },
+    {
+     "label": "WIN ~09h (WINZ26) fech. 04/12",
+     "value": "170.810 (-0,41%)",
+     "tone": "negative"
+    }
+   ]
+  },
+  {
+   "title": "Moedas",
+   "items": [
+    {
+     "label": "Dólar (USD/BRL) fech. 04/12",
+     "value": "R$ 5,7018 (+0,74%)",
+     "tone": "negative"
+    },
+    {
+     "label": "Bitcoin (USD)",
+     "value": "US$ 47.727 (+6,08%)",
+     "tone": "positive"
+    },
+    {
+     "label": "Bitcoin (R$, aprox.)",
+     "value": "R$ 275.365 (+3,89%)",
+     "tone": "positive"
+    }
+   ]
+  },
+  {
+   "title": "Índices",
+   "items": [
+    {
+     "label": "DXY",
+     "value": "104,63 (-0,26%)",
+     "tone": "positive"
+    },
+    {
+     "label": "VIX",
+     "value": "21,91 (+1,11%)",
+     "tone": "negative"
+    },
+    {
+     "label": "CRB (commodities) fech. 04/12",
+     "value": "372,52 (-0,86%)",
+     "tone": "negative"
+    },
+    {
+     "label": "EWZ (pré-market)",
+     "value": "US$ 31,21 (+0,19%)",
+     "tone": "neutral"
+    }
+   ]
+  },
+  {
+   "title": "ADR",
+   "items": [
+    {
+     "label": "Vale (VALE)",
+     "value": "US$ 10,20 (-0,29%)",
+     "tone": "neutral"
+    },
+    {
+     "label": "Petrobras (PBR)",
+     "value": "US$ 16,66 (+1,03%)",
+     "tone": "positive"
+    }
+   ]
+  },
+  {
+   "title": "Futuros Americanos",
+   "items": [
+    {
+     "label": "S&P 500 fut. (ES)",
+     "value": "7.299,75 (-0,07%)",
+     "tone": "neutral"
+    },
+    {
+     "label": "Dow Jones fut. (YM)",
+     "value": "50.885 (+0,15%)",
+     "tone": "neutral"
+    },
+    {
+     "label": "Nasdaq fut. (NQ)",
+     "value": "26.832,25 (-0,39%)",
+     "tone": "negative"
+    }
+   ]
+  },
+  {
+   "title": "Ásia",
+   "items": [
+    {
+     "label": "Nikkei 225",
+     "value": "59.623,36 (-0,54%)",
+     "tone": "negative"
+    },
+    {
+     "label": "Hang Seng",
+     "value": "22.351,86 (+0,36%)",
+     "tone": "neutral"
+    },
+    {
+     "label": "CSI 300",
+     "value": "3.994,11 (-0,29%)",
+     "tone": "neutral"
+    }
+   ]
+  },
+  {
+   "title": "Europa",
+   "items": [
+    {
+     "label": "DAX",
+     "value": "25.926,53 (+0,07%)",
+     "tone": "neutral"
+    },
+    {
+     "label": "FTSE 100",
+     "value": "10.993,50 (+0,16%)",
+     "tone": "neutral"
+    },
+    {
+     "label": "Euro Stoxx 50",
+     "value": "6.216,15 (+0,24%)",
+     "tone": "positive"
+    }
+   ]
+  },
+  {
+   "title": "Commodities",
+   "items": [
+    {
+     "label": "Petróleo Brent",
+     "value": "US$ 91,81 (+0,20%)",
+     "tone": "neutral"
+    },
+    {
+     "label": "Minério de ferro (Dalian)",
+     "value": "649 iuanes/t (-1,07%)",
+     "tone": "negative"
+    }
+   ]
+  },
+  {
+   "title": "Risco Brasil",
+   "items": [
+    {
+     "label": "CDS Brasil 5 anos fech. 04/12",
+     "value": "140 pts · baixo",
+     "tone": "positive"
+    }
+   ]
+  }
+ ],
+ "agenda": [
+  {
+   "time": "07:00",
+   "country": "EU",
+   "event": "PIB zona do euro t/t (3º tri)",
+   "stars": 3,
+   "actual": "N/D",
+   "forecast": "0,4%",
+   "previous": "0,4%"
+  },
+  {
+   "time": "08:00",
+   "country": "BR",
+   "event": "IGP-DI m/m (nov)",
+   "stars": 2,
+   "actual": "1,70%",
+   "forecast": "-",
+   "previous": "1,15%"
+  },
+  {
+   "time": "08:25",
+   "country": "BR",
+   "event": "Boletim Focus (BCB)",
+   "stars": 2,
+   "actual": "-",
+   "forecast": "-",
+   "previous": "-"
+  }
+ ],
+ "news": [
+  "Ibovespa fechou sexta em 170.284,48 pts (-0,25%), com quatro quedas seguidas e perda de 3,56% na semana; dólar fechou a R$ 5,7018 (+0,74%).",
+  "Governo deve anunciar às 15h pacote fiscal/PEC (segundo O Globo, limite de 2% ao ano para o crescimento de despesas por quatro anos); Copom e Fed decidem na quarta (09/12).",
+  "Minério de ferro cai 1,07% em Dalian, a 649 iuanes/t, com demanda chinesa fraca; Brent opera a US$ 91,81 (+0,20%).",
+  "Vale diz que cobranças de royalties da ANM somando R$ 17,9 bi 'não procedem'; Petrobras tem hoje a data de corte do dividendo intercalar de R$ 1,21 por ação.",
+  "IGP-DI de novembro subiu 1,70% (FGV); Focus sai às 8h25. Estrelas da agenda estimadas (fonte sem importância).",
+  "Nasdaq fut. recua 0,39% e Bitcoin sobe 6,08% a US$ 47.727 (Investing, 08:26)."
+ ]
 }
