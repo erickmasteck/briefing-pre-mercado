@@ -2,24 +2,24 @@
   "updated_at": "10/12/2026 08:55",
   "gap_estimate": "Abertura em leve baixa, cautela pré-CPI",
   "gap_tone": "negative",
-  "summary": "Pesam futuros de NY em queda (Dow -0,82%, Nasdaq -0,85%), Europa no vermelho (DAX -0,72%), EWZ -0,64% no pré-mercado e VIX em alta; a favor, Nikkei +0,81%, CSI 300 +0,53% e dólar que fechou em queda ontem (R$ 5,686, -0,66%). Ibovespa fechou ontem em 168.112 pts (+0,23%); CPI dos EUA às 10h30. Pendente/N/D: variação do ajuste e WIN ~09h (fontes divergentes) e níveis de Taxas - Frequências.",
+  "summary": "Pesam futuros de NY em queda (Dow -0,82%, Nasdaq -0,85%), Europa no vermelho (DAX -0,72%), EWZ -0,64% no pré-mercado e VIX em alta; a favor, Nikkei +0,81%, CSI 300 +0,53% e dólar que fechou em queda ontem (R$ 5,686, -0,66%). Ibovespa fechou ontem em 168.112 pts (+0,23%); CPI dos EUA às 10h30. Pendente/N/D: variação do ajuste e WIN ~09h (fontes divergentes).",
   "sections": [
     {
       "title": "Taxas - Frequências",
       "items": [
         {
           "label": "Nível 1",
-          "value": "N/D",
+          "value": "167.855",
           "tone": "neutral"
         },
         {
           "label": "Nível 2",
-          "value": "N/D",
+          "value": "167.760",
           "tone": "neutral"
         },
         {
           "label": "Nível 3",
-          "value": "N/D",
+          "value": "167.330",
           "tone": "neutral"
         }
       ]
