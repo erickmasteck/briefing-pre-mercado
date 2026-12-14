@@ -1,248 +1,212 @@
 {
- "updated_at": "11/12/2026 08:48",
- "gap_estimate": "Abertura mista, viés neutro a leve baixa",
- "gap_tone": "neutral",
- "summary": "Pesam Ásia em forte queda (Nikkei -3,76%), Europa no vermelho (DAX -1,55%), Petrobras ADR -2,16% no pré e Brent -5,62%; amenizam futuros de NY próximos da estabilidade (S&P +0,15%, Nasdaq +0,36%), Vale ADR +1,01% e EWZ +0,53% no pré. Ibovespa fechou ontem em 165.566 pts (-1,51%) e o dólar a R$ 5,782 (+1,69%); IPCA e IBC-Br saem às 9h. Pendente/N/D: níveis de Taxas - Frequências (a preencher) e WIN ~09h (fontes divergentes).",
- "sections": [
-  {
-   "title": "Taxas - Frequências",
-   "items": [
+  "updated_at": "14/12/2026 08:55",
+  "gap_estimate": "Abertura mista, viés neutro a leve alta",
+  "gap_tone": "neutral",
+  "summary": "Futuros de NY sobem (S&P +0,40%, Dow +0,43%), Europa e Nikkei em alta e Brent sobe 1,19% (ajuda Petrobras; PBR pré +1,16%), mas o minério cai 3,05% em Dalian e VALE recua 0,79% no pré. Ibovespa fechou sexta em 165.174,38 pts (-0,24%; semana -3,00%); WIN fechou 11/12 em 165.352. Pendente/N/D: Taxas-Frequências (Níveis 1-3), variação do ajuste do WIN e WIN ao vivo (antes das 09h).",
+  "sections": [
     {
-     "label": "Nível 1",
-     "value": "N/D",
-     "tone": "neutral"
+      "title": "Taxas - Frequências",
+      "items": [
+        {
+          "label": "Nível 1",
+          "value": "166.655",
+          "tone": "neutral"
+        },
+        {
+          "label": "Nível 2",
+          "value": "166.560",
+          "tone": "neutral"
+        },
+        {
+          "label": "Nível 3",
+          "value": "166.130",
+          "tone": "neutral"
+        }
+      ]
     },
     {
-     "label": "Nível 2",
-     "value": "N/D",
-     "tone": "neutral"
+      "title": "Ajuste Mini Índice",
+      "items": [
+        {
+          "label": "Ajuste (pontos)",
+          "value": "165.352",
+          "tone": "neutral"
+        },
+        {
+          "label": "Variação (pontos)",
+          "value": "N/D",
+          "tone": "neutral"
+        },
+        {
+          "label": "WIN ~09h (WINZ26) fech. 11/12",
+          "value": "165.352 (-0,23%)",
+          "tone": "neutral"
+        }
+      ]
     },
     {
-     "label": "Nível 3",
-     "value": "N/D",
-     "tone": "neutral"
+      "title": "Moedas",
+      "items": [
+        {
+          "label": "Dólar (USD/BRL) fech. 11/12",
+          "value": "R$ 5,752 (-0,48%)",
+          "tone": "positive"
+        },
+        {
+          "label": "Bitcoin (USD)",
+          "value": "US$ 46.848 (-1,75%)",
+          "tone": "negative"
+        },
+        {
+          "label": "Bitcoin (R$, aprox.)",
+          "value": "R$ 270.409 (-1,68%)",
+          "tone": "negative"
+        }
+      ]
+    },
+    {
+      "title": "Índices",
+      "items": [
+        {
+          "label": "DXY",
+          "value": "105,76 (+0,24%)",
+          "tone": "negative"
+        },
+        {
+          "label": "VIX",
+          "value": "23,15 (-0,43%)",
+          "tone": "positive"
+        },
+        {
+          "label": "CRB (commodities) fech. 11/12",
+          "value": "361,87 (-2,00%)",
+          "tone": "negative"
+        },
+        {
+          "label": "EWZ (pré-market)",
+          "value": "US$ 30,17 (-0,23%)",
+          "tone": "neutral"
+        }
+      ]
+    },
+    {
+      "title": "ADR",
+      "items": [
+        {
+          "label": "Vale (VALE)",
+          "value": "US$ 10,00 (-0,79%)",
+          "tone": "negative"
+        },
+        {
+          "label": "Petrobras (PBR)",
+          "value": "US$ 15,74 (+1,16%)",
+          "tone": "positive"
+        }
+      ]
+    },
+    {
+      "title": "Futuros Americanos",
+      "items": [
+        {
+          "label": "S&P 500 fut. (ES)",
+          "value": "7.161,25 (+0,40%)",
+          "tone": "positive"
+        },
+        {
+          "label": "Dow Jones fut. (YM)",
+          "value": "49.650 (+0,43%)",
+          "tone": "positive"
+        },
+        {
+          "label": "Nasdaq fut. (NQ)",
+          "value": "26.659,25 (+0,23%)",
+          "tone": "neutral"
+        }
+      ]
+    },
+    {
+      "title": "Ásia",
+      "items": [
+        {
+          "label": "Nikkei 225",
+          "value": "58.683,56 (+1,94%)",
+          "tone": "positive"
+        },
+        {
+          "label": "Hang Seng",
+          "value": "22.332,37 (+0,47%)",
+          "tone": "positive"
+        },
+        {
+          "label": "CSI 300",
+          "value": "3.998,25 (+0,21%)",
+          "tone": "neutral"
+        }
+      ]
+    },
+    {
+      "title": "Europa",
+      "items": [
+        {
+          "label": "DAX",
+          "value": "25.374,04 (+0,42%)",
+          "tone": "positive"
+        },
+        {
+          "label": "FTSE 100",
+          "value": "10.795,55 (+0,04%)",
+          "tone": "neutral"
+        },
+        {
+          "label": "Euro Stoxx 50",
+          "value": "6.090,55 (+0,25%)",
+          "tone": "neutral"
+        }
+      ]
+    },
+    {
+      "title": "Commodities",
+      "items": [
+        {
+          "label": "Petróleo Brent",
+          "value": "US$ 85,78 (+1,19%)",
+          "tone": "positive"
+        },
+        {
+          "label": "Minério de ferro (Dalian)",
+          "value": "619 iuanes/t (-3,05%)",
+          "tone": "negative"
+        }
+      ]
+    },
+    {
+      "title": "Risco Brasil",
+      "items": [
+        {
+          "label": "CDS Brasil 5 anos fech. 11/12",
+          "value": "144,81 pts · baixo",
+          "tone": "positive"
+        }
+      ]
     }
-   ]
-  },
-  {
-   "title": "Ajuste Mini Índice",
-   "items": [
+  ],
+  "agenda": [
     {
-     "label": "Ajuste (pontos)",
-     "value": "165.734",
-     "tone": "neutral"
-    },
-    {
-     "label": "Variação (pontos)",
-     "value": "-2.864 (-1,70%)",
-     "tone": "negative"
-    },
-    {
-     "label": "WIN ~09h (WINZ26) fech. 10/12",
-     "value": "N/D",
-     "tone": "neutral"
+      "time": "08:30",
+      "country": "BR",
+      "event": "Boletim Focus (BCB)",
+      "stars": 2,
+      "actual": "-",
+      "forecast": "-",
+      "previous": "-"
     }
-   ]
-  },
-  {
-   "title": "Moedas",
-   "items": [
-    {
-     "label": "Dólar (USD/BRL) fech. 10/12",
-     "value": "R$ 5,782 (+1,69%)",
-     "tone": "negative"
-    },
-    {
-     "label": "Bitcoin (USD)",
-     "value": "US$ 46.877 (-2,86%)",
-     "tone": "negative"
-    },
-    {
-     "label": "Bitcoin (R$, aprox.)",
-     "value": "R$ 270.625 (-2,16%)",
-     "tone": "negative"
-    }
-   ]
-  },
-  {
-   "title": "Índices",
-   "items": [
-    {
-     "label": "DXY",
-     "value": "105,14 (-0,52%)",
-     "tone": "neutral"
-    },
-    {
-     "label": "VIX",
-     "value": "25,28 (-3,62%)",
-     "tone": "positive"
-    },
-    {
-     "label": "CRB (commodities) fech. 10/12",
-     "value": "369,24 (-0,38%)",
-     "tone": "neutral"
-    },
-    {
-     "label": "EWZ (pré-market)",
-     "value": "US$ 30,32 (+0,53%)",
-     "tone": "positive"
-    }
-   ]
-  },
-  {
-   "title": "ADR",
-   "items": [
-    {
-     "label": "Vale (VALE)",
-     "value": "US$ 10,04 (+1,01%) pré",
-     "tone": "positive"
-    },
-    {
-     "label": "Petrobras (PBR)",
-     "value": "US$ 15,89 (-2,16%) pré",
-     "tone": "negative"
-    }
-   ]
-  },
-  {
-   "title": "Futuros Americanos",
-   "items": [
-    {
-     "label": "S&P 500 fut. (ES)",
-     "value": "+0,15% (08:37)",
-     "tone": "neutral"
-    },
-    {
-     "label": "Dow Jones fut. (YM)",
-     "value": "+0,07% (08:37)",
-     "tone": "neutral"
-    },
-    {
-     "label": "Nasdaq fut. (NQ)",
-     "value": "+0,36% (08:37)",
-     "tone": "positive"
-    }
-   ]
-  },
-  {
-   "title": "Ásia",
-   "items": [
-    {
-     "label": "Nikkei 225",
-     "value": "57.564,61 (-3,76%)",
-     "tone": "negative"
-    },
-    {
-     "label": "Hang Seng",
-     "value": "22.227,41 (-0,88%)",
-     "tone": "negative"
-    },
-    {
-     "label": "CSI 300",
-     "value": "3.989,75 (-0,68%)",
-     "tone": "negative"
-    }
-   ]
-  },
-  {
-   "title": "Europa",
-   "items": [
-    {
-     "label": "DAX",
-     "value": "25.202,01 (-1,55%)",
-     "tone": "negative"
-    },
-    {
-     "label": "FTSE 100",
-     "value": "10.774,99 (-0,94%)",
-     "tone": "negative"
-    },
-    {
-     "label": "Euro Stoxx 50",
-     "value": "6.030,15 (-1,48%)",
-     "tone": "negative"
-    }
-   ]
-  },
-  {
-   "title": "Commodities",
-   "items": [
-    {
-     "label": "Petróleo Brent",
-     "value": "US$ 85,11 (-5,62%)",
-     "tone": "negative"
-    },
-    {
-     "label": "Minério de ferro (Dalian) fech. 11/12",
-     "value": "633,50 iuanes (-1,86%)",
-     "tone": "negative"
-    }
-   ]
-  },
-  {
-   "title": "Risco Brasil",
-   "items": [
-    {
-     "label": "CDS Brasil 5 anos fech. 10/12",
-     "value": "140,51 pts · baixo",
-     "tone": "positive"
-    }
-   ]
-  }
- ],
- "agenda": [
-  {
-   "time": "09:00",
-   "country": "BR",
-   "event": "IPCA m/m (nov)",
-   "stars": 3,
-   "actual": "-",
-   "forecast": "0,34%",
-   "previous": "0,14%"
-  },
-  {
-   "time": "09:00",
-   "country": "BR",
-   "event": "IPCA a/a (nov)",
-   "stars": 3,
-   "actual": "-",
-   "forecast": "4,80%",
-   "previous": "4,63%"
-  },
-  {
-   "time": "09:00",
-   "country": "BR",
-   "event": "IBC-Br m/m (out)",
-   "stars": 2,
-   "actual": "-",
-   "forecast": "N/D",
-   "previous": "-0,2%"
-  },
-  {
-   "time": "11:40",
-   "country": "US",
-   "event": "Discursos de Goolsbee e Barkin (Fed)",
-   "stars": 2,
-   "actual": "-",
-   "forecast": "-",
-   "previous": "-"
-  },
-  {
-   "time": "16:00",
-   "country": "US",
-   "event": "Discursos de Waller e Cook (Fed)",
-   "stars": 2,
-   "actual": "-",
-   "forecast": "-",
-   "previous": "-"
-  }
- ],
- "news": [
-  "Ibovespa fechou ontem em 165.566 pts (-1,51%), sétima queda em oito pregões; dólar comercial fechou a R$ 5,782 (+1,69%), com dúvidas sobre o pacote fiscal desidratado no Congresso.",
-  "Senado aprovou a PEC do ajuste fiscal (corte de emendas reduzido de 30% para 10%); o projeto que taxa big techs e eleva impostos de bancos volta à Câmara. Copom manteve a Selic em 13,75%.",
-  "Em NY, Dow -3,13%, S&P 500 -2,91% e Nasdaq -3,03% ontem; CPI dos EUA subiu 3,7% a/a em novembro e o Fed elevou os juros para 4%-4,25%, com novas altas projetadas em 2027.",
-  "Nikkei caiu 3,76% e Kospi 5,36% com a venda de ações de tecnologia e dúvidas sobre o financiamento de projetos de IA; Nvidia acumula queda de cerca de 45% desde as máximas de outubro.",
-  "Brent recua ~5,6% para US$ 85,11, menor nível desde agosto, após a Câmara dos EUA votar para limitar a guerra com o Irã e a saída de Netanyahu em Israel; minério em Dalian (I2705) fechou a 633,50 iuanes (-1,86%).",
-  "Estrelas da agenda estimadas (fontes sem importância); horários e projeções conforme Investing.com, Valor e TradeMap."
- ]
+  ],
+  "news": [
+    "Brent fechou sexta em US$ 84,77 (-6,00%), menor nível desde agosto, após votação na Câmara dos EUA para limitar a guerra com o Irã e saída de Netanyahu; hoje sobe ~1,2% (US$ 85,78).",
+    "Ibovespa fechou sexta em 165.174,38 pts (-0,24%), semana -3,00%, pressionado por Petrobras (PETR4 -3,94%); dólar comercial fechou a R$ 5,752 (-0,48%).",
+    "Minério de ferro cai 3,05% em Dalian (619 iuanes/t), terceira queda seguida, por demanda fraca de aço e rumores sobre negociação de contratos longos.",
+    "Fed subiu juros em 0,25 p.p. (faixa 4,00%-4,25%) na semana passada; BCE, BoE e BoJ decidem juros esta semana, com expectativa de alta de 0,25 p.p.",
+    "Brasil: Selic mantida em 13,75%; Focus hoje (inflação 2027) e ata do Copom amanhã (15/12). Oracle divulga balanço hoje após o fechamento e PPI dos EUA sai amanhã.",
+    "Agenda: o Investing não mostrou estrelas; Focus foi incluído com estrela estimada (2), outros eventos de hoje omitidos por falta de confirmação."
+  ]
 }
