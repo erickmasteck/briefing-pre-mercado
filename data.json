@@ -1,25 +1,25 @@
 {
-  "updated_at": "17/12/2026 08:53",
-  "gap_estimate": "Abertura em alta",
-  "gap_tone": "positive",
-  "summary": "Futuros de NY sobem (ES +1,08%, NQ +1,68%), Nikkei +2,99%, Europa em alta (~1%), EWZ +0,83% e ADRs de Vale e Petrobras em alta no pré-market, com Brent +2,54%; Hang Seng -0,38% e CSI 300 -0,07% limitam. Ibovespa fechou quarta (16/12) em 163.610 pts (+0,70%). Pendente/N/D: variação do ajuste do WIN. Decisões de juros do BoE (09:00) e do BCE (10:15) no radar.",
+  "updated_at": "18/12/2026 08:51",
+  "gap_estimate": "Abertura mista, viés neutro",
+  "gap_tone": "neutral",
+  "summary": "Ásia e Europa sobem (Nikkei +1,20%, Hang Seng +0,61%, DAX +0,73%) e os ADRs de Vale e Petrobras operam em leve alta no pré-market, mas futuros de NY recuam (ES -0,18%, NQ -0,43%), EWZ cai 0,51% no pré-market e Brent recua 0,70%. Ibovespa fechou quinta (17/12) em 165.026 pts (+0,87%). Pendente/N/D: variação do ajuste do WIN.",
   "sections": [
     {
       "title": "Taxas - Frequências",
       "items": [
         {
           "label": "Nível 1",
-          "value": "167.585",
+          "value": "167.525",
           "tone": "neutral"
         },
         {
           "label": "Nível 2",
-          "value": "167.490",
+          "value": "167.430",
           "tone": "neutral"
         },
         {
           "label": "Nível 3",
-          "value": "167.060",
+          "value": "167.000",
           "tone": "neutral"
         }
       ]
@@ -29,7 +29,7 @@
       "items": [
         {
           "label": "Ajuste (pontos)",
-          "value": "166.686",
+          "value": "168.156",
           "tone": "neutral"
         },
         {
@@ -38,8 +38,8 @@
           "tone": "neutral"
         },
         {
-          "label": "WIN ~09h (WING27) fech. 16/12",
-          "value": "166.686",
+          "label": "WIN ~09h (WING27) fech. 17/12",
+          "value": "168.156",
           "tone": "neutral"
         }
       ]
@@ -48,19 +48,19 @@
       "title": "Moedas",
       "items": [
         {
-          "label": "Dólar (USD/BRL) fech. 16/12",
-          "value": "R$ 5,7628 (-0,34%)",
+          "label": "Dólar (USD/BRL) fech. 17/12",
+          "value": "R$ 5,6676 (-1,65%)",
           "tone": "positive"
         },
         {
           "label": "Bitcoin (USD)",
-          "value": "US$ 45.737,6 (+4,06%)",
-          "tone": "positive"
+          "value": "US$ 44.460,0 (-2,81%)",
+          "tone": "negative"
         },
         {
           "label": "Bitcoin (R$, aprox.)",
-          "value": "R$ 262.992 (+3,16%)",
-          "tone": "positive"
+          "value": "R$ 252.939 (-3,87%)",
+          "tone": "negative"
         }
       ]
     },
@@ -69,23 +69,23 @@
       "items": [
         {
           "label": "DXY",
-          "value": "106,27 (-0,30%)",
+          "value": "106,13 (+0,06%)",
           "tone": "neutral"
         },
         {
           "label": "VIX",
-          "value": "22,04 (-7,28%)",
-          "tone": "positive"
+          "value": "20,83 (+2,21%)",
+          "tone": "negative"
         },
         {
-          "label": "CRB (commodities) fech. 16/12",
-          "value": "358,07 (+0,30%)",
+          "label": "CRB (commodities) fech. 17/12",
+          "value": "365,53 (+2,08%)",
           "tone": "positive"
         },
         {
           "label": "EWZ (pré-market)",
-          "value": "US$ 29,02 (+0,83%)",
-          "tone": "positive"
+          "value": "US$ 29,45 (-0,51%)",
+          "tone": "negative"
         }
       ]
     },
@@ -94,12 +94,12 @@
       "items": [
         {
           "label": "Vale (VALE)",
-          "value": "US$ 9,53 (+0,95%)",
+          "value": "US$ 9,71 (+0,10%)",
           "tone": "positive"
         },
         {
           "label": "Petrobras (PBR)",
-          "value": "US$ 15,25 (+0,73%)",
+          "value": "US$ 15,94 (+0,44%)",
           "tone": "positive"
         }
       ]
@@ -109,18 +109,18 @@
       "items": [
         {
           "label": "S&P 500 fut. (ES)",
-          "value": "+1,08%",
-          "tone": "positive"
+          "value": "-0,18%",
+          "tone": "negative"
         },
         {
           "label": "Dow Jones fut. (YM)",
-          "value": "+0,40%",
-          "tone": "positive"
+          "value": "+0,02%",
+          "tone": "neutral"
         },
         {
           "label": "Nasdaq fut. (NQ)",
-          "value": "+1,68%",
-          "tone": "positive"
+          "value": "-0,43%",
+          "tone": "negative"
         }
       ]
     },
@@ -129,17 +129,17 @@
       "items": [
         {
           "label": "Nikkei 225",
-          "value": "59.765,96 (+2,99%)",
+          "value": "60.482,35 (+1,20%)",
           "tone": "positive"
         },
         {
           "label": "Hang Seng",
-          "value": "21.872,67 (-0,38%)",
-          "tone": "negative"
+          "value": "22.006,64 (+0,61%)",
+          "tone": "positive"
         },
         {
           "label": "CSI 300",
-          "value": "3.992,54 (-0,07%)",
+          "value": "3.990,70 (-0,05%)",
           "tone": "negative"
         }
       ]
@@ -149,17 +149,17 @@
       "items": [
         {
           "label": "DAX",
-          "value": "25.063,74 (+1,07%)",
+          "value": "25.355,56 (+0,73%)",
           "tone": "positive"
         },
         {
           "label": "FTSE 100",
-          "value": "10.537,44 (+0,39%)",
+          "value": "10.640,55 (+0,42%)",
           "tone": "positive"
         },
         {
           "label": "Euro Stoxx 50",
-          "value": "6.017,75 (+1,16%)",
+          "value": "6.091,35 (+0,66%)",
           "tone": "positive"
         }
       ]
@@ -169,12 +169,12 @@
       "items": [
         {
           "label": "Petróleo Brent",
-          "value": "US$ 88,37 (+2,54%)",
-          "tone": "positive"
+          "value": "US$ 89,03 (-0,70%)",
+          "tone": "negative"
         },
         {
           "label": "Minério de ferro (Dalian)",
-          "value": "627 iuanes (-0,08%)",
+          "value": "624 iuanes (-0,16%)",
           "tone": "negative"
         }
       ]
@@ -183,8 +183,8 @@
       "title": "Risco Brasil",
       "items": [
         {
-          "label": "CDS Brasil 5 anos fech. 16/12",
-          "value": "149 pts · baixo",
+          "label": "CDS Brasil 5 anos fech. 17/12",
+          "value": "146 pts · baixo",
           "tone": "positive"
         }
       ]
@@ -192,66 +192,75 @@
   ],
   "agenda": [
     {
-      "time": "07:00",
-      "country": "EU",
-      "event": "IPC a/a (nov, final)",
-      "stars": 3,
-      "actual": "3,7%",
-      "forecast": "3,7%",
-      "previous": "4,0%"
-    },
-    {
-      "time": "08:00",
-      "country": "BR",
-      "event": "Relatório de Política Monetária (BCB)",
-      "stars": 2,
-      "actual": "-",
-      "forecast": "-",
-      "previous": "-"
-    },
-    {
-      "time": "09:00",
+      "time": "04:00",
       "country": "GB",
-      "event": "Decisão de juros do Banco da Inglaterra (dez)",
+      "event": "Vendas no varejo m/m (nov)",
       "stars": 3,
-      "actual": "-",
-      "forecast": "4,25%",
-      "previous": "4,00%"
+      "actual": "0,3%",
+      "forecast": "-0,3%",
+      "previous": "0,6%"
     },
     {
-      "time": "10:15",
-      "country": "EU",
-      "event": "Decisão de juros do BCE (dez)",
-      "stars": 3,
-      "actual": "-",
-      "forecast": "2,90%",
-      "previous": "2,65%"
+      "time": "04:00",
+      "country": "GB",
+      "event": "Vendas no varejo a/a (nov)",
+      "stars": 2,
+      "actual": "2,7%",
+      "forecast": "2,4%",
+      "previous": "1,9%"
+    },
+    {
+      "time": "04:00",
+      "country": "DE",
+      "event": "IPP m/m (nov)",
+      "stars": 2,
+      "actual": "0,4%",
+      "forecast": "-0,1%",
+      "previous": "1,4%"
+    },
+    {
+      "time": "08:30",
+      "country": "BR",
+      "event": "Investimento estrangeiro direto (nov)",
+      "stars": 2,
+      "actual": "US$ 11,30 bi",
+      "forecast": "US$ 8,75 bi",
+      "previous": "US$ 9,09 bi"
+    },
+    {
+      "time": "08:30",
+      "country": "BR",
+      "event": "Transações correntes (nov)",
+      "stars": 2,
+      "actual": "US$ -4,40 bi",
+      "forecast": "US$ -4,30 bi",
+      "previous": "US$ -3,97 bi"
     },
     {
       "time": "10:30",
       "country": "US",
-      "event": "Pedidos iniciais de seguro-desemprego",
-      "stars": 3,
+      "event": "Transações correntes (3º tri)",
+      "stars": 2,
       "actual": "-",
-      "forecast": "195K",
-      "previous": "193K"
+      "forecast": "US$ -328,0 bi",
+      "previous": "US$ -246,0 bi"
     },
     {
-      "time": "10:45",
-      "country": "EU",
-      "event": "Coletiva de imprensa do BCE (Lagarde)",
+      "time": "12:00",
+      "country": "US",
+      "event": "Confiança do consumidor Michigan - leitura final (dez)",
       "stars": 3,
       "actual": "-",
-      "forecast": "-",
-      "previous": "-"
+      "forecast": "58,8",
+      "previous": "58,8"
     }
   ],
   "news": [
-    "Ibovespa fechou quarta (16/12) em alta de 0,70%, aos 163.610 pontos, interrompendo quatro quedas seguidas, apoiado por bancos e pela melhora das bolsas internacionais; Vale recuou 1,1%.",
-    "Wall Street subiu na quarta: S&P 500 +1,17% (6.974,08), Nasdaq +1,48% (23.448,50) e Dow Jones +0,43% (47.916,42), com Micron e Nvidia entre os destaques.",
-    "Petróleo Brent sobe 2,54%, a US$ 88,37, após ataques a petroleiros no Oriente Médio, perto do Estreito de Ormuz e do porto de Basra; na quarta o Brent fechou a US$ 86,18 (+3,62%).",
-    "Nikkei fechou em alta de 2,99%, aos 59.765,96 pontos, enquanto Hang Seng caiu 0,38%; bolsas europeias sobem cerca de 1% nesta manhã.",
-    "IPC da zona do euro (leitura final de novembro) veio em 3,7% a/a, em linha com a projeção; decisões de juros do Banco da Inglaterra (09:00) e do BCE (10:15) e o RPM do BC (08:00) estão na agenda.",
+    "Ibovespa fechou quinta (17/12) em alta de 0,87%, aos 165.026,19 pontos, com apoio de blue chips e de ações ligadas ao petróleo; o dólar comercial caiu 1,65%, a R$ 5,6676.",
+    "Wall Street disparou na quinta: Nasdaq +4,14% (24.420,18), S&P 500 +3,19% (7.196,60) e Dow Jones +2,21% (48.973,79).",
+    "Futuros de NY recuam nesta manhã após o balanço da Micron: a ação cai quase 7% no pré-mercado, com receita apenas ligeiramente acima do esperado.",
+    "Brent cai 0,70%, a US$ 89,03, em correção após dois pregões de forte alta, mas caminha para alta semanal superior a 5% com ataques do Irã a petroleiros no Oriente Médio.",
+    "Banco do Japão elevou os juros em 0,25 ponto, para 1,5%, como esperado; Nikkei fechou em alta de 1,20% e bolsas europeias sobem nesta manhã.",
     "As estrelas da agenda foram estimadas, pois a fonte consultada não exibiu o grau de importância dos eventos."
   ]
 }
