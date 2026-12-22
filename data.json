@@ -1,25 +1,25 @@
 {
-  "updated_at": "21/12/2026 08:55",
-  "gap_estimate": "Abertura em leve alta",
-  "gap_tone": "positive",
-  "summary": "Futuros de NY sobem (ES +0,48%, NQ +0,62%, YM +0,28%), Ásia fechou majoritariamente em alta (Nikkei +1,58%, Hang Seng +0,95%), Europa avança (DAX +1,06%) e EWZ (+0,24%), Vale (+0,83%) e Petrobras (+0,50%) sobem no pré-market; pesam o dólar em leve alta (+0,17% no fech. de sexta), o minério em Dalian (-1,68%) e o CSI 300 (-0,08%). Ibovespa fechou sexta (18/12) em 165.061 pts (+0,02%). Pendente/N/D: variação do ajuste do WIN.",
+  "updated_at": "22/12/2026 08:58",
+  "gap_estimate": "Abertura mista, viés neutro",
+  "gap_tone": "neutral",
+  "summary": "Pesam os futuros de NY em queda no setor de tecnologia (NQ -1,18%, ES -0,34%), a Ásia majoritariamente em baixa (Nikkei -0,69%, CSI 300 -0,78%) após restrição dos EUA a chips, e Vale (-0,31%) e EWZ (-0,13%) no pré-market; sustentam a Europa em alta (DAX +0,61%), o Brent (+1,30%), a Petrobras (+1,46%) no pré-market e o Dow (+0,10%). Ibovespa fechou segunda (21/12) em alta de 1,41%, aos 167.388,40 pts. Pendente/N/D: variação do dólar e minério de ferro (Dalian).",
   "sections": [
     {
       "title": "Taxas - Frequências",
       "items": [
         {
           "label": "Nível 1",
-          "value": "168.940",
+          "value": "169.880",
           "tone": "neutral"
         },
         {
           "label": "Nível 2",
-          "value": "168.465",
+          "value": "169.405",
           "tone": "neutral"
         },
         {
           "label": "Nível 3",
-          "value": "168.370",
+          "value": "169.310",
           "tone": "neutral"
         }
       ]
@@ -29,17 +29,17 @@
       "items": [
         {
           "label": "Ajuste (pontos)",
-          "value": "167.891",
+          "value": "170.494",
           "tone": "neutral"
         },
         {
           "label": "Variação (pontos)",
-          "value": "N/D",
-          "tone": "neutral"
+          "value": "+2.603",
+          "tone": "positive"
         },
         {
-          "label": "WIN ~09h (WING27) fech. 18/12",
-          "value": "167.891",
+          "label": "WIN ~09h (WING27) fech. 21/12",
+          "value": "170.494",
           "tone": "neutral"
         }
       ]
@@ -48,18 +48,18 @@
       "title": "Moedas",
       "items": [
         {
-          "label": "Dólar (USD/BRL) fech. 18/12",
-          "value": "R$ 5,6770 (+0,17%)",
-          "tone": "negative"
+          "label": "Dólar (USD/BRL) fech. 21/12",
+          "value": "R$ 5,6513 (% N/D)",
+          "tone": "neutral"
         },
         {
           "label": "Bitcoin (USD)",
-          "value": "US$ 45.140,7 (-2,93%)",
-          "tone": "negative"
+          "value": "US$ 45.451,6 (+0,65%)",
+          "tone": "positive"
         },
         {
           "label": "Bitcoin (R$, aprox.)",
-          "value": "R$ 258.038 (-3,05%)",
+          "value": "R$ 257.597 (-0,04%)",
           "tone": "negative"
         }
       ]
@@ -69,23 +69,23 @@
       "items": [
         {
           "label": "DXY",
-          "value": "106,15 (-0,13%)",
+          "value": "106,16 (-0,02%)",
           "tone": "neutral"
         },
         {
           "label": "VIX",
-          "value": "17,59 (+1,15%)",
+          "value": "17,75 (+4,41%)",
           "tone": "negative"
         },
         {
-          "label": "CRB (commodities) fech. 18/12",
-          "value": "365,94 (+0,11%)",
+          "label": "CRB (commodities) fech. 21/12",
+          "value": "368,20 (+0,62%)",
           "tone": "positive"
         },
         {
           "label": "EWZ (pré-market)",
-          "value": "US$ 29,75 (+0,24%)",
-          "tone": "positive"
+          "value": "US$ 30,09 (-0,13%)",
+          "tone": "negative"
         }
       ]
     },
@@ -94,12 +94,12 @@
       "items": [
         {
           "label": "Vale (VALE)",
-          "value": "US$ 9,74 (+0,83%)",
-          "tone": "positive"
+          "value": "US$ 9,78 (-0,31%)",
+          "tone": "negative"
         },
         {
           "label": "Petrobras (PBR)",
-          "value": "US$ 16,21 (+0,50%)",
+          "value": "US$ 16,65 (+1,46%)",
           "tone": "positive"
         }
       ]
@@ -109,18 +109,18 @@
       "items": [
         {
           "label": "S&P 500 fut. (ES)",
-          "value": "+0,48%",
-          "tone": "positive"
+          "value": "-0,34%",
+          "tone": "negative"
         },
         {
           "label": "Dow Jones fut. (YM)",
-          "value": "+0,28%",
+          "value": "+0,10%",
           "tone": "positive"
         },
         {
           "label": "Nasdaq fut. (NQ)",
-          "value": "+0,62%",
-          "tone": "positive"
+          "value": "-1,18%",
+          "tone": "negative"
         }
       ]
     },
@@ -129,17 +129,17 @@
       "items": [
         {
           "label": "Nikkei 225",
-          "value": "61.438,76 (+1,58%)",
-          "tone": "positive"
+          "value": "61.013,60 (-0,69%)",
+          "tone": "negative"
         },
         {
           "label": "Hang Seng",
-          "value": "22.214,80 (+0,95%)",
+          "value": "22.230,68 (+0,07%)",
           "tone": "positive"
         },
         {
           "label": "CSI 300",
-          "value": "3.987,46 (-0,08%)",
+          "value": "3.956,55 (-0,78%)",
           "tone": "negative"
         }
       ]
@@ -149,17 +149,17 @@
       "items": [
         {
           "label": "DAX",
-          "value": "25.748,61 (+1,06%)",
+          "value": "25.943,53 (+0,61%)",
           "tone": "positive"
         },
         {
           "label": "FTSE 100",
-          "value": "10.710,88 (+0,24%)",
+          "value": "10.776,80 (+0,22%)",
           "tone": "positive"
         },
         {
           "label": "Euro Stoxx 50",
-          "value": "6.170,85 (+0,82%)",
+          "value": "6.171,35 (+0,18%)",
           "tone": "positive"
         }
       ]
@@ -169,13 +169,13 @@
       "items": [
         {
           "label": "Petróleo Brent",
-          "value": "US$ 87,92 (+0,14%)",
+          "value": "US$ 89,74 (+1,30%)",
           "tone": "positive"
         },
         {
           "label": "Minério de ferro (Dalian)",
-          "value": "614,50 iuanes (-1,68%)",
-          "tone": "negative"
+          "value": "N/D",
+          "tone": "neutral"
         }
       ]
     },
@@ -183,8 +183,8 @@
       "title": "Risco Brasil",
       "items": [
         {
-          "label": "CDS Brasil 5 anos fech. 18/12",
-          "value": "142,29 pts · baixo",
+          "label": "CDS Brasil 5 anos fech. 21/12",
+          "value": "141,63 pts · baixo",
           "tone": "positive"
         }
       ]
@@ -192,48 +192,21 @@
   ],
   "agenda": [
     {
-      "time": "08:25",
-      "country": "BR",
-      "event": "Boletim Focus (BCB)",
-      "stars": 2,
-      "actual": "-",
-      "forecast": "-",
-      "previous": "-"
-    },
-    {
-      "time": "10:30",
-      "country": "US",
-      "event": "Índice de Atividade Nacional do Fed de Chicago - CFNAI (nov)",
-      "stars": 2,
-      "actual": "-",
-      "forecast": "-",
-      "previous": "-0,06"
-    },
-    {
       "time": "12:00",
-      "country": "EU",
-      "event": "Confiança do consumidor (dez)",
+      "country": "US",
+      "event": "Confiança do Consumidor CB (dez)",
       "stars": 2,
       "actual": "-",
-      "forecast": "-17,0",
-      "previous": "-16,9"
-    },
-    {
-      "time": "15:00",
-      "country": "BR",
-      "event": "Balança comercial semanal (Secex)",
-      "stars": 2,
-      "actual": "-",
-      "forecast": "-",
-      "previous": "-"
+      "forecast": "101,6",
+      "previous": "103,3"
     }
   ],
   "news": [
-    "Ibovespa fechou sexta-feira (18/12) praticamente estável, com alta de 0,02%, aos 165.061,41 pontos, sustentado pela Petrobras; na semana, o índice acumulou queda de 0,07%.",
-    "Wall Street fechou sexta em alta pela terceira sessão seguida: Dow Jones +1,23% (49.574,63), S&P 500 +1,46% (7.301,33) e Nasdaq +1,91% (24.888,18).",
-    "Bolsas asiáticas fecharam majoritariamente em alta com otimismo em IA: Nikkei +1,58%, Kospi +2,72%; na China, o PBoC manteve as taxas LPR de 1 e 5 anos.",
-    "Houthis afirmaram na sexta-feira ter atacado instalações de petróleo e gás na Arábia Saudita; o Brent opera perto da estabilidade nesta manhã, a US$ 87,92 (+0,14%).",
-    "Agenda da semana: PCE de novembro e PIB do 3º tri dos EUA, além do IPCA-15, saem na quarta (23/12); a B3 não terá pregão em 24 e 25/12.",
-    "As estrelas da agenda foram estimadas, pois a fonte consultada não exibiu o grau de importância dos eventos."
+    "Ibovespa fechou segunda-feira (21/12) em alta de 1,41%, aos 167.388,40 pontos, com apoio da Petrobras e das bolsas no exterior; o dólar comercial encerrou em leve queda de 0,07%, a R$ 5,65.",
+    "A aprovação nos EUA de medida para restringir o acesso de grupos estrangeiros a chips avançados pressionou ações de tecnologia na Ásia: Kospi -2,3%, Nikkei -0,69% (61.013,60) e Hang Seng Tech -2,7%.",
+    "Wall Street fechou segunda em alta: S&P 500 +0,66% (7.349,16), Nasdaq +0,52% (25.017,28) e Dow Jones +0,45% (49.799,83); nesta manhã os futuros estão mistos, com o Nasdaq futuro em queda.",
+    "PIB do Reino Unido no 3º trimestre cresceu 0,6%, 0,1 ponto abaixo da prévia.",
+    "STF: Toffoli homologou acordo que adia para 1º/03/2027 o início da cobrança da CBS e do IBS, ainda pendente de análise do plenário; PCE e PIB do 3º tri dos EUA saem amanhã (23/12).",
+    "Agenda: incluído apenas o evento com importância confirmada (2 estrelas); demais eventos do dia ficaram de fora por falta de classificação confiável."
   ]
 }
